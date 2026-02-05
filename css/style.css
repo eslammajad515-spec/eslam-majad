@@ -1,0 +1,400 @@
+/* @import url();  لاستعاء اي مجلد مثل الخطوط ااو مجل صور  */ 
+
+/* ===== إعدادات عامة ===== */
+/* الخط العربي الأساسي */
+body {
+    font-family: 'Cairo', 'Roboto', sans-serif;
+    
+}
+
+/* العناوين */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display',
+     'Cairo', serif;
+    font-weight: 700; 
+    color: #00aced;
+}
+
+/* أزرار */
+.btn, .hero-btn {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 600;
+}
+
+/* تحسين navbar */
+.navbar-brand, .nav-link {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 600;
+}
+
+
+/* ===== NAVBAR ===== */
+.custom-navbar {
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+    transition: background 0.3s ease;
+}
+
+.custom-navbar .nav-link {
+    color: #fff;
+    font-size: 1rem;
+    margin-right: 15px;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+    color: #dc3545;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+}
+
+.scrolled {
+    background: rgba(0, 0, 0, 0.85) !important;
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+    width: 100%;
+    height: 700px;
+    background-image: url("../assets_images/imge2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    text-align: center;
+    max-width: 700px;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 40px ;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #00aeed7a;
+    color: #fff;
+    padding: 14px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #00aeed7a;
+}
+
+/* ================================== */
+
+
+.help-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.cards {
+    display:grid;
+   
+    grid-template-columns: repeat(auto-fit, minmax(420px,1fr));
+    gap: 30px; /* 👈 المسافة بين المربعات */
+    margin-top: 30px;
+}
+
+.card { 
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    font-size: 200px;
+    color: #2b7a78;
+    margin-bottom: 20px;
+}
+/******العدادات*********/
+.counter-section {
+    padding: 6px 0;
+    background-color: #00aeed7a;
+    
+}
+
+.counter-box {
+    background: #0c8aa0b7;
+    border: 2px solid #1da1f2;
+    border-radius: 12px;
+    align-items: center;
+    padding: 60px 20px;
+    transition: all 0.3s ease;
+    margin-top: 40px;
+    height: 75%;
+}
+
+.counter-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-color: #e1e4e7;
+}
+
+.counter-box h2 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #e8ecf1;
+    margin-bottom: 10px;
+}
+
+.counter-box p {
+    font-size: 18px;
+    color: #555;
+    margin: 0;
+}
+
+
+/* ===== جدول المساعدات والفلترة ===== */
+#aid-table input#searchInput {
+    font-family: 'Cairo';
+    padding: 10px 15px;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+#aid-table input#searchInput:focus {
+    border-color: #00aeed7a;
+    box-shadow: 0 2px 10px rgba(220,53,69,0.2);
+    outline: none;
+}
+
+#aid-table table {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 500;
+    font-size: 1.3rem;
+}
+
+
+
+
+
+
+/* ===== نموذج طلب المساعدة ===== */
+/* خلفية القسم */
+#aid-request {
+    background: linear-gradient(135deg, #f3eced, #c5beb3); /* لون جميل متدرج */
+    padding: 60px 0;
+}
+
+/* العنوان */
+#aid-request h3 {
+    font-size: 70px;
+    font-weight: bold;
+    color: #0f0f0f;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+
+/* الفورم */
+#aidForm {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#aidForm:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* الحقول */
+#aidForm .form-control, 
+#aidForm .form-select, 
+#aidForm textarea {
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    padding: 12px;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#aidForm .form-control:focus,
+#aidForm .form-select:focus,
+#aidForm textarea:focus {
+    border-color: #ff5f6d;
+    box-shadow: 0 0 10px rgba(255,95,109,0.3);
+    outline: none;
+    font-family: 'Times New Roman', Times, serif;
+}
+.fa-solid{
+    size: 290px;
+   font-weight: 900px;
+    color: rgb(82, 156, 216);
+}
+
+.text-center h3{
+ color: #1da1f2;
+}
+#aidForm .form-control, #aidForm .form-select, #aidForm textarea {
+    border-radius: 10px;
+    border: 1px solid #050505;
+    padding: 12px;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#aidForm label {
+    color: #1c1919;
+    font-weight: 500;
+}
+
+/* زر الإرسال */
+#aidForm .btn-danger {
+    background: #3d60a0;;
+    border: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#aidForm .btn-danger:hover {
+    background: #00aeed7a;
+    transform: translateY(-3px);
+}
+
+/* رسالة الحالة */
+#requestStatus {
+    font-size: 1.1rem;
+    border-radius: 10px;
+    padding: 15px;
+    transition: all 0.3s ease;
+}
+
+#requestStatus.show {
+    display: block !important;
+}
+
+/* ===== FOOTER ===== */
+.social-footer {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+}
+
+.social-footer a {
+    color: #fff;
+    margin: 0 10px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social-footer a:hover {
+    color: #1da1f2;
+}
+/* =====  فورم طلب المساعدة ===== */
+#aidForm {
+    font-family: 'Roboto', sans-serif; /* نوع الخط */
+}
+
+#aidForm label {
+    color: #000; /* جعل العنوان أسود */
+    font-weight: 500;
+}
+
+.footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+  }
+  
+  .footer p {
+    margin-bottom: 10px;
+    font-size: 14px;
+  }
+  
+  .social-icons a {
+    color: #fff;
+    margin: 0 10px;
+    font-size: 18px;
+    transition: color 0.3s ease;
+  }
+  
+  .social-icons a:hover {
+    color: #00aced;
+  }
+
+ 
+    .carded {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      width: 100%;
+      padding: 20px;
+      text-align: right;
+      direction: rtl;
+    }
+
+    .carded h1 {
+      font-size: 32px;
+      color: #0f2f50;
+      margin-bottom: 10px
+    }
+
+    .carded h2 {
+      font-size: 32px;
+      color: #34495e;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    
+    }
+
+    .carded p {
+      font-size: 24px;
+      color: #0f0f0f;
+      line-height: 1.6;
+      margin: 10px;
+    }
+
+    .carded a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 15px;
+      background-color: #3498db;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+
+    .carded a:hover {
+      background-color: #2980b9;
+    }  
